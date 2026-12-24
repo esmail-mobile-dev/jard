@@ -47,8 +47,7 @@ The SQLite database (`dintest.db`) has four tables: `Category`, `Products`, `Sal
 You need the Flutter SDK and a physical device with a camera for barcode scanning.
 
 ```bash
-git clone <repository-url>
-cd <project-folder>
+git clone <https://github.com/esmail-mobile-dev/jard.git>
 flutter pub get
 flutter run
 ```
