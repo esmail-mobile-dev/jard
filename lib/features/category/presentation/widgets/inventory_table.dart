@@ -57,18 +57,10 @@ class IventroryTable extends StatelessWidget {
                           child: Alert(
                             message: context.tr.deleteMessage,
                             onPressed: () {
-                              Utils.shoAlert(
-                                context,
-                                child: Alert(
-                                  message: context.tr.deleteMessage,
-                                  onPressed: () {
-                                    context
-                                        .read<CategoryCubit>()
-                                        .deleteCategory(category);
-                                    Navigator.of(context).pop();
-                                  },
-                                ),
+                              context.read<CategoryCubit>().deleteCategory(
+                                category,
                               );
+                              Navigator.of(context).pop();
                             },
                           ),
                         );

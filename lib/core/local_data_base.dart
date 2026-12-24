@@ -48,6 +48,8 @@ class DatabaseHelper {
         picesPerCarton REAL,
         creatAt TEXT,
         updateAT TEXT
+        FOREIGN KEY (categoryID) REFERENCES Category(id) ON DELETE CASCADE ON UPDATE CASCADE 
+
       )
     ''');
     await db.execute('''
