@@ -55,5 +55,8 @@ flutter run
 
 ## Author
 
-**Esmail Al Fahad**, Flutter Developer, Riyadh
-[GitHub](https://github.com/esmail-mobile-dev)
+ESMAIL ALFAHAD
+
+Flutter Developer
+
+LinkedIn: www.linkedin.com/in/esmail-alfahad
