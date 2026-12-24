@@ -53,7 +53,8 @@ flutter pub get
 flutter run
 ```
 
-## Author
+## 👨‍💻 Developer
+
 
 ESMAIL ALFAHAD
 
